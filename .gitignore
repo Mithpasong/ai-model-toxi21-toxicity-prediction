@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+# 원본/전처리 데이터는 재생성 가능 (README의 데이터 준비 참고)
+data/
+
+# 학습된 모델 파일 (랜덤포레스트만 263MB)
+models/
+
+# 분자 단위 예측값은 용량이 커서 제외하고, 평가 요약만 저장소에 둔다
+results/predictions_*.csv
